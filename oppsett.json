@@ -12,6 +12,22 @@
     {"navn": "Gamle norske slagere", "adresse": "https://open.spotify.com/playlist/2gMvfo1JWDw4lCu4nkftYs"},
     {"navn": "Trekkspill og gammeldans", "adresse": "https://open.spotify.com/playlist/2Bq9oZN2Oa38odHK3l73Hw"}
   ],
+  "apent": [
+    {"navn": "Extra Strand", "ikon": "🛒", "under": "Dagligvarer", "telefon": "76 12 44 12", "tider": ["7-23", "7-23", "7-23", "7-23", "7-23", "7-23", ""], "avvik": {"2026-12-31": "7-18"}},
+    {"navn": "Apotek 1", "ikon": "💊", "under": "Sortland Storsenter", "telefon": "76 11 15 30", "tider": ["9-19", "9-19", "9-19", "9-19", "9-19", "10-16", ""], "avvik": {"2026-12-28": "10-17", "2026-12-29": "10-17", "2026-12-30": "10-17", "2026-12-31": "10-16"}},
+    {"navn": "Legevakten", "ikon": "🩺", "under": "Ring alltid først", "telefon": "116 117", "tider": ["0-24", "0-24", "0-24", "0-24", "0-24", "0-24", "0-24"]},
+    {"navn": "Bunnpris", "ikon": "🧺", "under": "Søndagsåpent, også post", "telefon": "76 12 23 00", "tider": ["8-22", "8-22", "8-22", "8-22", "8-22", "9-20", "9-23"], "helligdag": "?", "avvik": {"2026-12-26": "9-23", "2026-12-31": "8-16", "2027-01-01": "9-23"}},
+    {"navn": "Vinmonopolet", "ikon": "🍷", "under": "Sortland Storsenter", "tider": ["10-17", "10-17", "10-17", "10-18", "10-18", "10-16", ""], "avvik": {"2026-12-31": "10-15"}},
+    {"navn": "Biblioteket", "ikon": "📚", "under": "Kulturfabrikken", "telefon": "952 64 330", "tider": ["10-16", "10-16", "10-16", "10-16", "10-16", "11-15", ""]}
+  ],
+  "taxi": [
+    {"navn": "Extra Strand", "ikon": "🛒", "adresse": "Arons vei 5, 8400 Sortland"},
+    {"navn": "Sortland Storsenter", "ikon": "🏬", "adresse": "Strandgata 24, 8400 Sortland"},
+    {"navn": "Blåbyen kjøpesenter", "ikon": "🛍️", "adresse": "Sjøgata 30, 8400 Sortland"},
+    {"navn": "Legekontoret", "ikon": "🩺", "adresse": "Parkveien 10, 8400 Sortland"},
+    {"navn": "Kulturfabrikken", "ikon": "📚", "adresse": "Strandgata 1, 8400 Sortland"},
+    {"navn": "Sykehuset", "ikon": "🏥", "adresse": "Ivar Bergsmos gate 3, 8450 Stokmarknes"}
+  ],
   "nyheter": [
     {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
     {"navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt", "logo": "https://r.acdn.no/local/v3/publications/www.blv.no/gfx/square_logo.jpg"},
@@ -21,12 +37,15 @@
     {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"}
   ],
   "fliser": [
+    { "id": "idag", "tekst": "I dag", "ikon": "📅", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.side.idag", "vis": true },
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
-    { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#A63A2E", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
+    { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#9A5B00", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
     { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": true },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
     { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
+    { "id": "taxi", "tekst": "Taxi", "ikon": "🚕", "farge": "#3C1F2D", "type": "app", "pakke": "no.willumsen.side.taxi", "vis": true },
+    { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
     { "id": "havna", "tekst": "Se på havna", "ikon": "⚓", "farge": "#8A5A0B", "type": "nett", "adresse": "https://sortland-havn.no/", "vis": false },
     { "id": "boker", "tekst": "Lese bøker", "ikon": "📖", "farge": "#99406B", "type": "app", "pakke": "com.bookbites.library", "vis": false }
   ]
