@@ -1,6 +1,6 @@
 {
   "versjon": 1,
-  "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "nede-hoyre", "storrelse": "stor", "dempEtterSek": 0 },
+  "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-midten", "storrelse": "stor", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
   "oppdatering": "natt",
   "fliser": [
