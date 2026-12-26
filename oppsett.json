@@ -3,18 +3,21 @@
   "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-klokka", "storrelse": "middels", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
   "oppdatering": "av",
+  "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413 },
   "nyheter": [
-    { "navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt" },
-    { "navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt" },
-    { "navn": "NRK Nordland", "adresse": "https://www.nrk.no/nordland/toppsaker.rss", "gruppe": "lokalt" },
-    { "navn": "NRK", "adresse": "https://www.nrk.no/toppsaker.rss", "gruppe": "norge" }
+    {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
+    {"navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt", "logo": "https://r.acdn.no/local/v3/publications/www.blv.no/gfx/square_logo.jpg"},
+    {"navn": "NRK Nordland", "adresse": "https://www.nrk.no/nordland/toppsaker.rss", "gruppe": "lokalt", "logo": "https://static.nrk.no/publisering/kurator-visning/assets/apple-touch-icon.png"},
+    {"navn": "NRK", "adresse": "https://www.nrk.no/toppsaker.rss", "gruppe": "norge", "logo": "https://static.nrk.no/publisering/kurator-visning/assets/apple-touch-icon.png"},
+    {"navn": "VG", "adresse": "https://www.vg.no/rss/feed/?categories=1068", "gruppe": "norge", "logo": "https://www.vg.no/vgc/cdn/vgno/assets/apple-touch-icon.png"},
+    {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"}
   ],
   "fliser": [
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "app", "pakke": "no.nrk.tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#A63A2E", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
     { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": true },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
-    { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "app", "pakke": "no.nrk.yr", "vis": true },
+    { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
     { "id": "havna", "tekst": "Se på havna", "ikon": "⚓", "farge": "#8A5A0B", "type": "nett", "adresse": "https://sortland-havn.no/", "vis": false },
     { "id": "boker", "tekst": "Lese bøker", "ikon": "📖", "farge": "#99406B", "type": "app", "pakke": "com.bookbites.library", "vis": false }
