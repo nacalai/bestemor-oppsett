@@ -40,7 +40,7 @@
     { "id": "idag", "tekst": "I dag", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.side.idag", "vis": false },
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#9A5B00", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
-    { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": true },
+    { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": false },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
     { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
