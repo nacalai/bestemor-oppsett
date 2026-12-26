@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Bestemors meny</title>
+<style>
+:root{--blekk:#10222E;--bunn:#E3EBEF;--flate:#fff;--strek:#B9C8D0;--dus:#4A5F6C;--bla:#1F5E8C;--rod:#A63A2E}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--flate);color:var(--blekk);font:17px/1.45 system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--strek);background:var(--flate);border-radius:8px;padding:9px 14px;min-height:44px}
+button:disabled{opacity:.4;cursor:default}button.hoved{background:var(--bla);border-color:var(--bla);color:#fff;font-weight:600}
+:focus-visible{outline:3px solid var(--bla);outline-offset:2px}
+main{max-width:1180px;margin:auto;padding:20px 16px 110px;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 10px}p{margin:4px 0}.dus{color:var(--dus);font-size:15px}
+@media(min-width:900px){main{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}header{grid-column:1/-1}.vis{position:sticky;top:16px;align-self:start}}
+.brett{container-type:inline-size;border:10px solid var(--blekk);border-radius:18px;background:var(--bunn);aspect-ratio:16/10;overflow:hidden}
+.skjerm{height:100%;padding:2cqw;display:flex;flex-direction:column;gap:1.4cqw}
+.stopp{display:flex;justify-content:space-between;align-items:center;gap:2cqw;font-size:3.5cqw;font-weight:500}
+.pille{background:#FFD43B;color:var(--blekk);border:.25cqw solid var(--blekk);outline:.3cqw solid #fff;font-weight:600;border-radius:9cqw;padding:1.1cqw 2.4cqw;font-size:2.7cqw;white-space:nowrap}
+.rute{flex:1;display:grid;gap:1.3cqw;grid-auto-rows:1fr;min-height:0}
+.flis{border-radius:1.6cqw;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:3.1cqw;font-weight:500;line-height:1.2;overflow:hidden;min-height:0}
+.flis span{font-size:6.8cqw;line-height:1.2}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--strek)}
+li{border-bottom:1px solid var(--strek);background:var(--flate)}li.dras{box-shadow:0 6px 20px #10222e40;position:relative;z-index:2}
+.rad{display:flex;align-items:center;gap:8px;padding:7px 0}.rad .navn{flex:1;min-width:0;text-align:left;border:0;background:none;padding:6px;display:flex;gap:10px;align-items:center;overflow-wrap:anywhere}
+.merke{flex:none;width:38px;height:38px;border-radius:8px;display:grid;place-items:center;font-size:21px}
+.skjult .merke{opacity:.35}.skjult .navn{color:var(--dus)}
+.tak{cursor:grab;touch-action:none;border:0;padding:6px 9px;color:var(--dus)}.pil{padding:0;width:42px}
+.felt{padding:4px 4px 18px;display:grid;gap:12px}label{display:grid;gap:4px;font-size:15px;color:var(--dus)}
+input,select{border:1px solid var(--strek);border-radius:8px;padding:9px 11px;min-height:44px;width:100%;background:var(--flate);color:var(--blekk);font-size:17px}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--bla)}.kryss{display:flex;align-items:center;gap:10px;color:var(--blekk);font-size:17px;min-height:44px}
+.farger{display:flex;flex-wrap:wrap;gap:8px}.farger button{width:44px;height:44px;padding:0;border:3px solid #fff}.farger button[aria-pressed=true]{outline:3px solid var(--blekk)}
+.to{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.linje{position:fixed;inset:auto 0 0;background:var(--flate);border-top:1px solid var(--strek);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;justify-content:flex-end;z-index:5}
+.linje p{flex:1;font-size:15px;min-width:0}.feil{color:var(--rod)}section+section{margin-top:28px}
+dialog{border:0;border-radius:14px;padding:22px;max-width:460px;width:calc(100% - 32px);color:var(--blekk)}dialog::backdrop{background:#10222e99}dialog form{display:grid;gap:14px}
+.knapper{display:flex;gap:10px;flex-wrap:wrap}
+</style></head><body>
+<main><header><h1>Bestemors meny</h1><p class="dus">Endringer kommer på nettbrettet innen et kvarter, eller neste gang menyen åpnes.</p></header>
+<div class="vis"><h2>Slik ser det ut</h2><div class="brett"><div class="skjerm" id="skjerm"></div></div><p class="dus">Apper som ikke er installert på nettbrettet, skjules der til de er på plass.</p></div>
+<div><section><h2>Knapper i menyen</h2><ol id="liste"></ol><p><button id="ny" type="button">Legg til knapp</button></p></section>
+<section><h2>Utseende og oppførsel</h2><div class="to" id="valg"></div></section></div></main>
+<div class="linje"><p id="melding" role="status">Henter …</p><button id="forkast" disabled>Forkast</button><button id="lagre" class="hoved" disabled>Lagre</button></div>
+<dialog id="nokkel"><form method="dialog"><h2>Lagringsnøkkel</h2><p>Lag en nøkkel på GitHub som bare gjelder <b>bestemor-oppsett</b>, med <b>Contents: Read and write</b>. Den lagres bare i denne nettleseren.</p>
+<p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Lag nøkkel på GitHub</a></p>
+<label>Nøkkel<input id="nfelt" type="password" autocomplete="off"></label><div class="knapper"><button class="hoved" value="ok">Lagre</button><button value="">Avbryt</button></div></form></dialog>
+<script>
+"use strict";
+const FARGER=[["Blå","#1F5E8C"],["Rød","#A63A2E"],["Lilla","#5D4A8A"],["Grønn","#2F6B45"],["Turkis","#136A6F"],["Grå","#44525E"],["Oker","#8A5A0B"],["Rosa","#99406B"]];
+const APPER=[["NRK TV","no.nrk.tv"],["NRK Radio","no.nrk.mobil.radio"],["Spotify","com.spotify.music"],["YouTube","com.google.android.youtube"],["Yr","no.nrk.yr"],["Puslespill (Simon Tatham)","name.boyle.chris.sgtpuzzles"],["Wordfeud","com.hbwares.wordfeud.free"],["BookBites","com.bookbites.library"]];
+const VALG=[["meny","tittel","Overskrift"],["meny","kolonner","Knapper i bredden",[[2,"2"],[3,"3"],[4,"4"]]],["meny","tilbakeEtterMin","Menyen går tilbake til bildene",[[1,"Etter 1 minutt"],[3,"Etter 3 minutter"],[5,"Etter 5 minutter"],[0,"Aldri av seg selv"]]],
+["knapp","tekst","Tekst på den flytende knappen"],["knapp","hjemTekst","Tekst for å gå tilbake"],["knapp","plassering","Hvor knappen ligger",[["nede-hoyre","Nede til høyre"],["nede-midten","Nede i midten"],["nede-venstre","Nede til venstre"],["oppe-hoyre","Oppe til høyre"],["oppe-midten","Oppe i midten"],["oppe-venstre","Oppe til venstre"]]],
+["knapp","storrelse","Størrelse på knappen",[["stor","Stor"],["middels","Middels"],["liten","Liten"]]],["knapp","dempEtterSek","Knappen over film og TV",[[0,"Alltid helt tydelig"],[8,"Litt svakere etter 8 sekunder"]]],["knapp","vis","Flytende knapp",[[true,"Vises"],[false,"Skjult"]]],[null,"oppdatering","Nye appversjoner",[["natt","Installeres om natten"],["straks","Installeres straks"],["av","Installeres ikke"]]]];
+const $=i=>document.getElementById(i),eier=location.hostname.endsWith(".github.io")?location.hostname.split(".")[0]:(new URLSearchParams(location.search).get("eier")||"");
+const API=`https://api.github.com/repos/${eier}/bestemor-oppsett/contents/oppsett.json`;
+let d,rent="",sha="",apen=null;
+const lager={les(){try{return localStorage.getItem("bestemor-nokkel")||""}catch{return ""}},sett(v){try{v?localStorage.setItem("bestemor-nokkel",v):localStorage.removeItem("bestemor-nokkel")}catch{}}};
+function el(t,a={},...b){const e=document.createElement(t);for(const[k,v]of Object.entries(a))k.startsWith("on")?e.addEventListener(k.slice(2),v):k==="class"?e.className=v:k in e&&k!=="list"?e[k]=v:e.setAttribute(k,v);e.append(...b);return e}
+function si(t,feil){$("melding").textContent=t;$("melding").className=feil?"feil":""}
+const b64=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s))),fra64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));
+const hode=()=>({Accept:"application/vnd.github+json",...(lager.les()?{Authorization:"Bearer "+lager.les()}:{})});
+async function hent(){
+  try{
+    if(!eier){d=await(await fetch("oppsett.json")).json()}
+    else{let r=await fetch(API+"?t="+Date.now(),{headers:hode()});if(r.status===401){lager.sett("");r=await fetch(API+"?t="+Date.now(),{headers:hode()})}
+      if(!r.ok)throw Error("GitHub svarte "+r.status);const j=await r.json();sha=j.sha;d=JSON.parse(fra64(j.content))}
+    rent=JSON.stringify(d);apen=null;alt();si("Alt er lagret.");
+  }catch(e){si("Klarte ikke å hente oppsettet. "+e.message,true)}
+}
+function feilI(){for(const f of d.fliser){if(!f.tekst.trim())return"En knapp mangler navn.";if(f.type==="nett"){let u;try{u=new URL(f.adresse)}catch{}if(!u||u.protocol!=="https:")return`«${f.tekst}» trenger en adresse som starter med https://`}else if(!/^[A-Za-z]\w*(\.\w+)+$/.test(f.pakke||""))return`«${f.tekst}» mangler app.`}return""}
+function endret(){const e=JSON.stringify(d)!==rent,f=feilI();$("lagre").disabled=!e||!!f;$("forkast").disabled=!e;si(f||(e?"Du har endringer som ikke er lagret.":"Alt er lagret."),!!f);tegn()}
+function alt(){liste();valg();endret()}
+function tegn(){
+  const v=d.fliser.filter(f=>f.vis),k=Math.max(1,Math.min(+d.meny.kolonner,v.length));
+  const r=el("div",{class:"rute"});r.style.gridTemplateColumns=`repeat(${k},minmax(0,1fr))`;
+  for(const f of v){const x=el("div",{class:"flis"},el("span",{},f.ikon||""),f.tekst);x.style.background=f.farge;r.append(x)}
+  $("skjerm").replaceChildren(el("div",{class:"stopp"},d.meny.tittel,el("div",{class:"pille"},d.knapp.hjemTekst)),r);
+}
+function flytt(i,j){if(j<0||j>=d.fliser.length)return;d.fliser.splice(j,0,d.fliser.splice(i,1)[0]);alt()}
+function dra(e,li){
+  e.preventDefault();const h=e.currentTarget,ol=$("liste"),f=d.fliser[[...ol.children].indexOf(li)];h.setPointerCapture(e.pointerId);li.classList.add("dras");
+  const flyttet=m=>{const n=li.nextElementSibling,p=li.previousElementSibling;if(n&&m.clientY>n.getBoundingClientRect().top+n.offsetHeight/2)n.after(li);else if(p&&m.clientY<p.getBoundingClientRect().top+p.offsetHeight/2)p.before(li)};
+  const slutt=()=>{h.removeEventListener("pointermove",flyttet);const til=[...ol.children].indexOf(li);d.fliser.splice(d.fliser.indexOf(f),1);d.fliser.splice(til,0,f);alt()};
+  h.addEventListener("pointermove",flyttet);h.addEventListener("lostpointercapture",slutt,{once:true});
+}
+function liste(){
+  $("liste").replaceChildren(...d.fliser.map((f,i)=>{
+    const li=el("li",{class:f.vis?"":"skjult"}),m=el("span",{class:"merke"},f.ikon||"");m.style.background=f.farge;
+    li.append(el("div",{class:"rad"},el("button",{class:"tak",type:"button","aria-label":"Dra "+f.tekst,onpointerdown:e=>dra(e,li)},"⠿"),
+      el("button",{class:"navn",type:"button","aria-expanded":String(apen===f),onclick:()=>{apen=apen===f?null:f;liste()}},m,el("span",{},f.tekst+(f.vis?"":" (skjult)"))),
+      el("button",{class:"pil",type:"button",disabled:i===0,"aria-label":`Flytt ${f.tekst} opp`,onclick:()=>flytt(i,i-1)},"↑"),
+      el("button",{class:"pil",type:"button",disabled:i===d.fliser.length-1,"aria-label":`Flytt ${f.tekst} ned`,onclick:()=>flytt(i,i+1)},"↓")));
+    if(apen===f)li.append(felt(f));return li}));
+}
+function felt(f){
+  const tekst=(n,k,x={})=>el("label",{},n,el("input",{value:f[k]||"",oninput:e=>{f[k]=e.target.value;endret()},onchange:()=>liste(),...x}));
+  const kjent=APPER.some(a=>a[1]===f.pakke),valgt=f.type==="nett"?"nett":kjent?f.pakke:"annen";
+  const s=el("select",{onchange:e=>{const v=e.target.value;if(v==="nett"){f.type="nett";delete f.pakke;f.adresse=f.adresse||"https://"}else{f.type="app";delete f.adresse;f.pakke=v==="annen"?"":v}alt()}},
+    ...APPER.map(a=>el("option",{value:a[1]},a[0])),el("option",{value:"annen"},"En annen app"),el("option",{value:"nett"},"En nettside"));s.value=valgt;
+  const b=el("div",{class:"felt"},el("div",{class:"to"},tekst("Navn","tekst",{maxLength:30}),tekst("Symbol (emoji)","ikon",{maxLength:8})),el("label",{},"Åpner",s));
+  if(valgt==="nett")b.append(tekst("Nettadresse","adresse",{type:"url"}));if(valgt==="annen")b.append(tekst("App-ID, det som står etter id= i Play-lenken","pakke",{autocapitalize:"off"}));
+  b.append(el("div",{class:"farger",role:"group","aria-label":"Farge"},...FARGER.map(([n,h])=>{const k=el("button",{type:"button","aria-label":n,"aria-pressed":String(f.farge===h),onclick:()=>{f.farge=h;alt()}});k.style.background=h;return k})),
+    el("label",{class:"kryss"},el("input",{type:"checkbox",checked:f.vis,onchange:e=>{f.vis=e.target.checked;alt()}}),"Vis på nettbrettet"),
+    el("div",{},el("button",{type:"button",class:"feil",onclick:()=>{d.fliser.splice(d.fliser.indexOf(f),1);apen=null;alt()}},"Fjern knappen")));
+  return b;
+}
+function valg(){$("valg").replaceChildren(...VALG.map(([g,k,n,v])=>{const o=g?d[g]:d;let i;
+  if(v){i=el("select",{onchange:e=>{o[k]=v[e.target.selectedIndex][0];endret()}},...v.map(x=>el("option",{},x[1])));i.selectedIndex=v.findIndex(x=>x[0]===o[k])}
+  else i=el("input",{value:o[k],maxLength:40,oninput:e=>{o[k]=e.target.value;endret()}});return el("label",{},n,i)}))}
+function spor(){return new Promise(r=>{$("nfelt").value="";$("nokkel").returnValue="";$("nokkel").showModal();$("nokkel").addEventListener("close",()=>{const v=$("nfelt").value.trim();$("nfelt").value="";if($("nokkel").returnValue==="ok"&&v){lager.sett(v);r(v)}else r("")},{once:true})})}
+$("lagre").onclick=async()=>{
+  if(!lager.les()&&!await spor())return;
+  $("lagre").disabled=true;si("Lagrer …");const ut=JSON.stringify(d,null,2)+"\n",kopi=JSON.stringify(d);
+  try{const r=await fetch(API,{method:"PUT",headers:hode(),body:JSON.stringify({message:"Endre menyen",content:b64(ut),sha,branch:"main"})});
+    if(r.status===401||r.status===403||r.status===404){lager.sett("");throw Error("Nøkkelen virker ikke. Trykk Lagre og legg inn en ny.")}
+    if(r.status===409||r.status===422)throw Error("Noen andre har endret menyen. Last siden på nytt og prøv igjen.");
+    if(!r.ok)throw Error("GitHub svarte "+r.status);
+    sha=(await r.json()).content.sha;rent=kopi;endret();if(JSON.stringify(d)===rent)si("Lagret. Nettbrettet henter det innen et kvarter.");
+  }catch(e){$("lagre").disabled=false;si(e.message,true)}
+};
+$("forkast").onclick=()=>{d=JSON.parse(rent);apen=null;alt()};
+$("ny").onclick=()=>{const f={id:"k"+Date.now().toString(36),tekst:"Ny knapp",ikon:"⭐",farge:FARGER[d.fliser.length%8][1],type:"app",pakke:APPER[3][1],vis:true};d.fliser.push(f);apen=f;alt();$("liste").lastElementChild.scrollIntoView({block:"center"})};
+addEventListener("beforeunload",e=>{if(d&&JSON.stringify(d)!==rent)e.preventDefault()});hent();
+</script></body></html>

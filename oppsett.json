@@ -1,0 +1,16 @@
+{
+  "versjon": 1,
+  "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "nede-hoyre", "storrelse": "stor", "dempEtterSek": 0 },
+  "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
+  "oppdatering": "natt",
+  "fliser": [
+    { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "app", "pakke": "no.nrk.tv", "vis": true },
+    { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#A63A2E", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
+    { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": true },
+    { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
+    { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "app", "pakke": "no.nrk.yr", "vis": true },
+    { "id": "nyheter", "tekst": "Lokale nyheter", "ikon": "📰", "farge": "#44525E", "type": "nett", "adresse": "https://www.vol.no/", "vis": true },
+    { "id": "havna", "tekst": "Se på havna", "ikon": "⚓", "farge": "#8A5A0B", "type": "nett", "adresse": "https://sortland-havn.no/", "vis": false },
+    { "id": "boker", "tekst": "Lese bøker", "ikon": "📖", "farge": "#99406B", "type": "app", "pakke": "com.bookbites.library", "vis": false }
+  ]
+}
