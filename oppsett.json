@@ -3,6 +3,7 @@
   "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-klokka", "storrelse": "middels", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
   "oppdatering": "av",
+  "tv": { "kanaler": ["nrk1_nordland", "nrk2", "nrk3"] },
   "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413 },
   "nyheter": [
     {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
@@ -13,7 +14,7 @@
     {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"}
   ],
   "fliser": [
-    { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "app", "pakke": "no.nrk.tv", "vis": true },
+    { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#A63A2E", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
     { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": true },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },

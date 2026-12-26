@@ -69,7 +69,7 @@ async function hent(){
     rent=JSON.stringify(d);apen=null;alt();si("Alt er lagret.");
   }catch(e){si("Klarte ikke å hente oppsettet. "+e.message,true)}
 }
-function feilI(){for(const f of d.fliser){if(!f.tekst.trim())return"En knapp mangler navn.";if(f.type==="nett"){let u;try{u=new URL(f.adresse)}catch{}if(!u||u.protocol!=="https:")return`«${f.tekst}» trenger en adresse som starter med https://`}else if(f.type==="vaer"){}else if(f.type==="nyheter"){if(!(d.nyheter||[]).length)return"Velg minst én nyhetskilde."}else if(!/^[A-Za-z]\w*(\.\w+)+$/.test(f.pakke||""))return`«${f.tekst}» mangler app.`}return""}
+function feilI(){for(const f of d.fliser){if(!f.tekst.trim())return"En knapp mangler navn.";if(f.type==="nett"){let u;try{u=new URL(f.adresse)}catch{}if(!u||u.protocol!=="https:")return`«${f.tekst}» trenger en adresse som starter med https://`}else if(f.type==="vaer"||f.type==="tv"){}else if(f.type==="nyheter"){if(!(d.nyheter||[]).length)return"Velg minst én nyhetskilde."}else if(!/^[A-Za-z]\w*(\.\w+)+$/.test(f.pakke||""))return`«${f.tekst}» mangler app.`}return""}
 function endret(){const e=JSON.stringify(d)!==rent,f=feilI();$("lagre").disabled=!e||!!f;$("forkast").disabled=!e;si(f||(e?"Du har endringer som ikke er lagret.":"Alt er lagret."),!!f);tegn()}
 function alt(){liste();valg();kilder();endret()}
 const kildevalg=a=>{const k=d.nyheter.find(x=>x.adresse===a);return k?k.gruppe+(k.abonnement?"+":""):""};
@@ -99,8 +99,8 @@ function liste(){
 function felt(f){
   const tekst=(n,k,x={})=>el("label",{},n,el("input",{value:f[k]||"",oninput:e=>{f[k]=e.target.value;endret()},onchange:()=>liste(),...x}));
   const kjent=APPER.some(a=>a[1]===f.pakke),valgt=f.type!=="app"?f.type:kjent?f.pakke:"annen";
-  const s=el("select",{onchange:e=>{const v=e.target.value;if(v==="nyheter"||v==="vaer"){f.type=v;delete f.pakke;delete f.adresse}else if(v==="nett"){f.type="nett";delete f.pakke;f.adresse=f.adresse||"https://"}else{f.type="app";delete f.adresse;f.pakke=v==="annen"?"":v}alt()}},
-    ...APPER.map(a=>el("option",{value:a[1]},a[0])),el("option",{value:"annen"},"En annen app"),el("option",{value:"nyheter"},"Nyhetssiden"),el("option",{value:"vaer"},"Værsiden for Sortland"),el("option",{value:"nett"},"En nettside"));s.value=valgt;
+  const s=el("select",{onchange:e=>{const v=e.target.value;if(v==="nyheter"||v==="vaer"||v==="tv"){f.type=v;delete f.pakke;delete f.adresse}else if(v==="nett"){f.type="nett";delete f.pakke;f.adresse=f.adresse||"https://"}else{f.type="app";delete f.adresse;f.pakke=v==="annen"?"":v}alt()}},
+    ...APPER.map(a=>el("option",{value:a[1]},a[0])),el("option",{value:"annen"},"En annen app"),el("option",{value:"tv"},"TV-siden (NRK)"),el("option",{value:"nyheter"},"Nyhetssiden"),el("option",{value:"vaer"},"Værsiden for Sortland"),el("option",{value:"nett"},"En nettside"));s.value=valgt;
   const b=el("div",{class:"felt"},el("div",{class:"to"},tekst("Navn","tekst",{maxLength:30}),tekst("Symbol (emoji)","ikon",{maxLength:8})),el("label",{},"Åpner",s));
   if(valgt==="nett")b.append(tekst("Nettadresse","adresse",{type:"url"}));if(valgt==="annen")b.append(tekst("App-ID, det som står etter id= i Play-lenken","pakke",{autocapitalize:"off"}));
   b.append(el("div",{class:"farger",role:"group","aria-label":"Farge"},...FARGER.map(([n,h])=>{const k=el("button",{type:"button","aria-label":n,"aria-pressed":String(f.farge===h),onclick:()=>{f.farge=h;alt()}});k.style.background=h;return k})),
