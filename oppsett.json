@@ -5,6 +5,13 @@
   "oppdatering": "av",
   "tv": { "kanaler": ["nrk1_nordland", "nrk2", "nrk3"] },
   "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413 },
+  "radio": { "kanaler": ["p1_nordland", "p1pluss", "klassisk", "folkemusikk", "jazz", "alltid_nyheter"] },
+  "musikk": [
+    {"navn": "Norske klassikere", "adresse": "https://open.spotify.com/playlist/5ZkEmEuMtyDJVR9mD83Keg"},
+    {"navn": "Gamle slagere og revyviser", "adresse": "https://open.spotify.com/playlist/5W6dRIjU9zC0Urx0JFuTiH"},
+    {"navn": "Gamle norske slagere", "adresse": "https://open.spotify.com/playlist/2gMvfo1JWDw4lCu4nkftYs"},
+    {"navn": "Trekkspill og gammeldans", "adresse": "https://open.spotify.com/playlist/2Bq9oZN2Oa38odHK3l73Hw"}
+  ],
   "nyheter": [
     {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
     {"navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt", "logo": "https://r.acdn.no/local/v3/publications/www.blv.no/gfx/square_logo.jpg"},
