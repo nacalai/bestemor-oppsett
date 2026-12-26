@@ -2,7 +2,8 @@
 <html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Bestemors meny</title>
 <style>
-:root{--blekk:#10222E;--bunn:#E3EBEF;--flate:#fff;--strek:#B9C8D0;--dus:#4A5F6C;--bla:#1F5E8C;--rod:#A63A2E}
+@font-face{font-family:Nunito;src:url(nunito.ttf);font-weight:800}
+:root{--blekk:#10222E;--bunn:#FFF4EA;--flate:#fff;--strek:#B9C8D0;--dus:#4A5F6C;--bla:#1F5E8C;--rod:#A63A2E}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--flate);color:var(--blekk);font:17px/1.45 system-ui,sans-serif}
 button,input,select{font:inherit;color:inherit}
@@ -13,12 +14,12 @@ main{max-width:1180px;margin:auto;padding:20px 16px 110px;display:grid;gap:28px;
 h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 10px}p{margin:4px 0}.dus{color:var(--dus);font-size:15px}
 @media(min-width:900px){main{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}header{grid-column:1/-1}.vis{position:sticky;top:16px;align-self:start}}
 .brett{container-type:inline-size;border:10px solid var(--blekk);border-radius:18px;background:var(--bunn);aspect-ratio:16/10;overflow:hidden}
-.skjerm{height:100%;padding:2cqw;display:flex;flex-direction:column;gap:1.4cqw}
-.stopp{display:flex;justify-content:space-between;align-items:center;gap:2cqw;font-size:3.5cqw;font-weight:500}
-.pille{background:#FFD43B;color:var(--blekk);border:.25cqw solid var(--blekk);outline:.3cqw solid #fff;font-weight:600;border-radius:9cqw;padding:1.1cqw 2.4cqw;font-size:2.7cqw;white-space:nowrap}
+.skjerm{color:#3C1F2D;font-family:Nunito,system-ui;font-weight:800;height:100%;padding:2cqw;display:flex;flex-direction:column;gap:1.4cqw}
+.stopp{display:flex;justify-content:space-between;align-items:center;gap:2cqw;font-size:3.5cqw;font-weight:800}
+.pille{background:#FF6B57;color:#fff;border-radius:9cqw;padding:1.1cqw 2.4cqw;font-size:2.7cqw;white-space:nowrap}
 .rute{flex:1;display:grid;gap:1.3cqw;grid-auto-rows:1fr;min-height:0}
-.flis{border-radius:1.6cqw;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:3.1cqw;font-weight:500;line-height:1.2;overflow:hidden;min-height:0}
-.flis span{font-size:6.8cqw;line-height:1.2}
+.flis{border-radius:3cqw;background:#fff;box-shadow:0 .4cqw 1.6cqw #b0806033;gap:.6cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:3.1cqw;font-weight:800;line-height:1.2;overflow:hidden;min-height:0}
+.flis span{font-size:5.4cqw;width:10.4cqw;height:10.4cqw;border-radius:50%;display:grid;place-items:center;line-height:1}
 ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--strek)}
 li{border-bottom:1px solid var(--strek);background:var(--flate)}li.dras{box-shadow:0 6px 20px #10222e40;position:relative;z-index:2}
 .rad{display:flex;align-items:center;gap:8px;padding:7px 0}.rad .navn{flex:1;min-width:0;text-align:left;border:0;background:none;padding:6px;display:flex;gap:10px;align-items:center;overflow-wrap:anywhere}
@@ -72,7 +73,7 @@ function alt(){liste();valg();endret()}
 function tegn(){
   const v=d.fliser.filter(f=>f.vis),k=Math.max(1,Math.min(+d.meny.kolonner,v.length));
   const r=el("div",{class:"rute"});r.style.gridTemplateColumns=`repeat(${k},minmax(0,1fr))`;
-  for(const f of v){const x=el("div",{class:"flis"},el("span",{},f.ikon||""),f.tekst);x.style.background=f.farge;r.append(x)}
+  for(const f of v){const s=el("span",{},f.ikon||"");s.style.background=f.farge;r.append(el("div",{class:"flis"},s,f.tekst))}
   $("skjerm").replaceChildren(el("div",{class:"stopp"},d.meny.tittel,el("div",{class:"pille"},d.knapp.hjemTekst)),r);
 }
 function flytt(i,j){if(j<0||j>=d.fliser.length)return;d.fliser.splice(j,0,d.fliser.splice(i,1)[0]);alt()}
