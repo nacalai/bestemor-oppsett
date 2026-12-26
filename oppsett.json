@@ -5,6 +5,7 @@
   "oppdatering": "av",
   "nyheter": [
     { "navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt" },
+    { "navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt" },
     { "navn": "NRK Nordland", "adresse": "https://www.nrk.no/nordland/toppsaker.rss", "gruppe": "lokalt" },
     { "navn": "NRK", "adresse": "https://www.nrk.no/toppsaker.rss", "gruppe": "norge" }
   ],
