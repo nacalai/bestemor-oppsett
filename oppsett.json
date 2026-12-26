@@ -2,7 +2,7 @@
   "versjon": 1,
   "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-klokka", "storrelse": "middels", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
-  "oppdatering": "natt",
+  "oppdatering": "av",
   "fliser": [
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "app", "pakke": "no.nrk.tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#A63A2E", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
