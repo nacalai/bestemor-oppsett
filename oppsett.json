@@ -28,6 +28,16 @@
     {"navn": "Kulturfabrikken", "ikon": "📚", "adresse": "Strandgata 1, 8400 Sortland"},
     {"navn": "Sykehuset", "ikon": "🏥", "adresse": "Ivar Bergsmos gate 3, 8450 Stokmarknes"}
   ],
+  "video": [
+    {"navn": "Trekkspill og gammeldans", "ikon": "🪗", "sok": "gammeldans trekkspill"},
+    {"navn": "Gamle norske slagere", "ikon": "🎶", "sok": "gamle norske slagere"},
+    {"navn": "Søte dyr", "ikon": "🐶", "sok": "søte dyr"},
+    {"navn": "Strikking", "ikon": "🧶", "sok": "strikke norsk"},
+    {"navn": "Mat og kaker", "ikon": "🍰", "sok": "norske kaker oppskrift"},
+    {"navn": "Vesterålen og Lofoten", "ikon": "⛰️", "sok": "Vesterålen Lofoten film"},
+    {"navn": "Norge i gamle dager", "ikon": "🎞️", "sok": "Norge i gamle dager film"},
+    {"navn": "Korte videoer", "ikon": "📱", "sok": "shorts"}
+  ],
   "nyheter": [
     {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
     {"navn": "Bladet Vesterålen", "adresse": "https://www.blv.no/service/rss", "gruppe": "lokalt", "logo": "https://r.acdn.no/local/v3/publications/www.blv.no/gfx/square_logo.jpg"},
@@ -46,6 +56,11 @@
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
     { "id": "taxi", "tekst": "Taxi", "ikon": "🚕", "farge": "#3C1F2D", "type": "app", "pakke": "no.willumsen.side.taxi", "vis": true },
     { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
+    { "id": "video", "tekst": "Se videoer", "ikon": "🎬", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.video", "vis": true },
+    { "id": "horoskop", "tekst": "Horoskop", "ikon": "✨", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.horoskop", "vis": true },
+    { "id": "soppel", "tekst": "Søppel", "ikon": "🗑️", "farge": "#2F6B45", "type": "app", "pakke": "no.willumsen.ny.soppel", "vis": true },
+    { "id": "moro", "tekst": "Moro", "ikon": "🪞", "farge": "#99406B", "type": "app", "pakke": "no.willumsen.ny.moro", "vis": true },
+    { "id": "lupe", "tekst": "Forstørre", "ikon": "🔍", "farge": "#44525E", "type": "app", "pakke": "no.willumsen.ny.lupe", "vis": true },
     { "id": "havna", "tekst": "Se på havna", "ikon": "⚓", "farge": "#8A5A0B", "type": "nett", "adresse": "https://sortland-havn.no/", "vis": false },
     { "id": "boker", "tekst": "Lese bøker", "ikon": "📖", "farge": "#99406B", "type": "app", "pakke": "com.bookbites.library", "vis": false }
   ]
