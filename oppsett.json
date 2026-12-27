@@ -29,14 +29,14 @@
     {"navn": "Sykehuset", "ikon": "🏥", "adresse": "Ivar Bergsmos gate 3, 8450 Stokmarknes"}
   ],
   "video": [
-    {"navn": "Trekkspill og gammeldans", "ikon": "🪗", "sok": "gammeldans trekkspill"},
-    {"navn": "Gamle norske slagere", "ikon": "🎶", "sok": "gamle norske slagere"},
-    {"navn": "Søte dyr", "ikon": "🐶", "sok": "søte dyr"},
-    {"navn": "Strikking", "ikon": "🧶", "sok": "strikke norsk"},
-    {"navn": "Mat og kaker", "ikon": "🍰", "sok": "norske kaker oppskrift"},
-    {"navn": "Vesterålen og Lofoten", "ikon": "⛰️", "sok": "Vesterålen Lofoten film"},
-    {"navn": "Norge i gamle dager", "ikon": "🎞️", "sok": "Norge i gamle dager film"},
-    {"navn": "Korte videoer", "ikon": "📱", "sok": "shorts"}
+    {"navn": "Gammeldans", "ikon": "🪗", "kilder": ["PLgG0H7d45hNAIvCaagnjel5_3RUts4f-3", "PL9Ajs8ONm3KJw_uW0n8zHF-EaBTPBbm2K", "PLj4h8ZA8mCDVCY9ZbPqBOg-sDML1T1XSP", "PLU68B6-9LBmZLNt5Wsa7N3Sm1hsN0bMMk"]},
+    {"navn": "Gamle slagere", "ikon": "🎶", "kilder": ["PLe4DPOsX7uhC0icQk1ITuOBKmnG_yN8-Q", "PLnNiIAtpMluH1vK8IbUl0QupKH4-PlB8k", "PLYmfCqLY3F7xa6-5Q562SFG6vJAmxqKfB"]},
+    {"navn": "Danseband", "ikon": "💃", "kilder": ["PLJiSbNfuZ2MVUGXolZob_XAiJBXWu8an4", "PLOUlC9ZHjtgWz6Zz-dGzlNtnNVACnYH59"]},
+    {"navn": "Norge før i tiden", "ikon": "🎞️", "kilder": ["UCbKQvjl1emq6Zj-Uij8BTbw"]},
+    {"navn": "Togturer", "ikon": "🚂", "kilder": ["UCj-Xm8j6WBgKY8OG7s9r2vQ"]},
+    {"navn": "Dyr og natur", "ikon": "🐶", "kilder": ["UCINb0wqPz-A0dV9nARjJlOQ", "UCwmZiChSryoWQCZMIQezgTg"]},
+    {"navn": "Mat", "ikon": "🍲", "kilder": ["UCdzR_2triPlkRtjgL7Embyw"]},
+    {"navn": "Strikking", "ikon": "🧶", "kilder": ["UCbLzRVY41wBLDqO1MwYE4aQ"]}
   ],
   "nyheter": [
     {"navn": "VOL", "adresse": "https://www.vol.no/rss", "gruppe": "lokalt", "logo": "https://www.vol.no/applefavicon.png"},
@@ -47,20 +47,19 @@
     {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"}
   ],
   "fliser": [
-    { "id": "idag", "tekst": "I dag", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.side.idag", "vis": false },
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#9A5B00", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
-    { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": false },
-    { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
-    { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
-    { "id": "taxi", "tekst": "Taxi", "ikon": "🚕", "farge": "#3C1F2D", "type": "app", "pakke": "no.willumsen.side.taxi", "vis": true },
-    { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
+    { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "video", "tekst": "Se videoer", "ikon": "🎬", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.video", "vis": true },
+    { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
     { "id": "horoskop", "tekst": "Horoskop", "ikon": "✨", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.horoskop", "vis": true },
+    { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
+    { "id": "taxi", "tekst": "Taxi", "ikon": "🚕", "farge": "#3C1F2D", "type": "app", "pakke": "no.willumsen.side.taxi", "vis": true },
     { "id": "soppel", "tekst": "Søppel", "ikon": "🗑️", "farge": "#2F6B45", "type": "app", "pakke": "no.willumsen.ny.soppel", "vis": true },
-    { "id": "moro", "tekst": "Moro", "ikon": "🪞", "farge": "#99406B", "type": "app", "pakke": "no.willumsen.ny.moro", "vis": true },
     { "id": "lupe", "tekst": "Forstørre", "ikon": "🔍", "farge": "#44525E", "type": "app", "pakke": "no.willumsen.ny.lupe", "vis": true },
+    { "id": "idag", "tekst": "I dag", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.side.idag", "vis": false },
+    { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": false },
     { "id": "havna", "tekst": "Se på havna", "ikon": "⚓", "farge": "#8A5A0B", "type": "nett", "adresse": "https://sortland-havn.no/", "vis": false },
     { "id": "boker", "tekst": "Lese bøker", "ikon": "📖", "farge": "#99406B", "type": "app", "pakke": "com.bookbites.library", "vis": false }
   ]
