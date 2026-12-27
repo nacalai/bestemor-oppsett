@@ -30,14 +30,26 @@
     {"navn": "Kulturfabrikken", "ikon": "📚", "adresse": "Strandgata 1, 8400 Sortland"},
     {"navn": "Sykehuset", "ikon": "🏥", "adresse": "Ivar Bergsmos gate 3, 8450 Stokmarknes"}
   ],
+  "klipp": [
+    {"navn": "André Rieu", "kilde": "UCAaX9NjMCos_Qwz3n41eUgg"},
+    {"navn": "Arctic Norway", "kilde": "UC2fQVmge7N_oJCUFNdZLLSA"},
+    {"navn": "The Dodo", "kilde": "UCINb0wqPz-A0dV9nARjJlOQ"},
+    {"navn": "Dyreparken", "kilde": "UCUA3uw5ydJX8vSPdDMCHWuA"},
+    {"navn": "The Pet Collective", "kilde": "UCPIvT-zcQl2H0vabdXJGcpg"},
+    {"navn": "GeoBeats Animals", "kilde": "UC7_VH_kj0aD9vhuHmFheUYQ"},
+    {"navn": "Nasjonalbiblioteket", "kilde": "UCbKQvjl1emq6Zj-Uij8BTbw"},
+    {"navn": "Cecilia Blomdahl", "kilde": "UCnFhQlaQIqs6vw_mmG0bRww"},
+    {"navn": "Hurtigruten", "kilde": "UCEwm1z6NpsmVkkaGKHhyGJA"},
+    {"navn": "Visit Norway", "kilde": "UCzzrEMctOaVjLYKqDtHrfYA"}
+  ],
   "video": [
     {"navn": "Gammeldans", "ikon": "🪗", "kilder": ["PLgG0H7d45hNAIvCaagnjel5_3RUts4f-3", "PL9Ajs8ONm3KJw_uW0n8zHF-EaBTPBbm2K", "PLj4h8ZA8mCDVCY9ZbPqBOg-sDML1T1XSP", "PLU68B6-9LBmZLNt5Wsa7N3Sm1hsN0bMMk"]},
     {"navn": "Gamle slagere", "ikon": "🎶", "kilder": ["PLe4DPOsX7uhC0icQk1ITuOBKmnG_yN8-Q", "PLnNiIAtpMluH1vK8IbUl0QupKH4-PlB8k", "PLYmfCqLY3F7xa6-5Q562SFG6vJAmxqKfB"]},
     {"navn": "Danseband", "ikon": "💃", "kilder": ["PLJiSbNfuZ2MVUGXolZob_XAiJBXWu8an4", "PLOUlC9ZHjtgWz6Zz-dGzlNtnNVACnYH59"]},
     {"navn": "Nordnorsk natur", "ikon": "🏔️", "kilder": ["UCpSICJZsg2stHa-H7h48Owg"]},
     {"navn": "Norge før i tiden", "ikon": "🎞️", "kilder": ["UCbKQvjl1emq6Zj-Uij8BTbw"]},
-    {"navn": "Togturer", "ikon": "🚂", "kilder": ["UCj-Xm8j6WBgKY8OG7s9r2vQ"], "vekt": -1.3},
-    {"navn": "Dyr og natur", "ikon": "🐶", "kilder": ["UCINb0wqPz-A0dV9nARjJlOQ", "UCwmZiChSryoWQCZMIQezgTg"], "vekt": -1.3},
+    {"navn": "Togturer", "ikon": "🚂", "kilder": ["UCj-Xm8j6WBgKY8OG7s9r2vQ"]},
+    {"navn": "Dyr og natur", "ikon": "🐶", "kilder": ["UCINb0wqPz-A0dV9nARjJlOQ", "UCwmZiChSryoWQCZMIQezgTg"]},
     {"navn": "Mat", "ikon": "🍲", "kilder": ["UCdzR_2triPlkRtjgL7Embyw"]}
   ],
   "nyheter": [
