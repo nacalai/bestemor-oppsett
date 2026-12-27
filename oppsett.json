@@ -58,6 +58,7 @@
     { "id": "horoskop", "tekst": "Horoskop", "ikon": "✨", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.horoskop", "vis": true },
     { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
     { "id": "taxi", "tekst": "Taxi", "ikon": "🚕", "farge": "#3C1F2D", "type": "app", "pakke": "no.willumsen.side.taxi", "vis": true },
+    { "id": "sted", "tekst": "Hvor er de?", "ikon": "📍", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.sted", "vis": true },
     { "id": "soppel", "tekst": "Søppel", "ikon": "🗑️", "farge": "#2F6B45", "type": "app", "pakke": "no.willumsen.ny.soppel", "vis": true },
     { "id": "idag", "tekst": "I dag", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.side.idag", "vis": false },
     { "id": "musikk", "tekst": "Musikk", "ikon": "🎺", "farge": "#5D4A8A", "type": "app", "pakke": "com.spotify.music", "vis": false },
