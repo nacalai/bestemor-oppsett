@@ -2,10 +2,11 @@
   "versjon": 1,
   "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-klokka", "storrelse": "middels", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
-  "hjem": { "eget": true, "bilderEtterSek": 60, "fliser": ["tv", "radio", "nyheter", "vaer", "spill"] },
+  "hjem": { "eget": true, "tommingDager": 14, "bilderEtterSek": 60, "fliser": ["tv", "radio", "nyheter", "vaer", "spill"] },
   "oppdatering": "av",
   "tv": { "kanaler": ["nrk1_nordland", "nrk2", "nrk3"] },
-  "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413 },
+  "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413,
+    "flere": [{ "sted": "Oslo", "hos": "hos Nicolai", "lat": 59.9139, "lon": 10.7522 }] },
   "radio": { "kanaler": ["p1_nordland", "p1pluss", "klassisk", "folkemusikk", "jazz", "alltid_nyheter"] },
   "musikk": [
     {"navn": "Norske klassikere", "adresse": "https://open.spotify.com/playlist/5ZkEmEuMtyDJVR9mD83Keg"},
