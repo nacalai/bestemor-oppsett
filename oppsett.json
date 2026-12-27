@@ -31,18 +31,22 @@
     {"navn": "Sykehuset", "ikon": "🏥", "adresse": "Ivar Bergsmos gate 3, 8450 Stokmarknes"}
   ],
   "klipp": [
-    {"navn": "André Rieu", "kilde": "UCAaX9NjMCos_Qwz3n41eUgg"},
-    {"navn": "Arctic Norway", "kilde": "UC2fQVmge7N_oJCUFNdZLLSA"},
+    {"navn": "Mr. Bean", "kilde": "UCkAGrHCLFmlK3H2kd6isipg"},
+    {"navn": "Simons katt", "kilde": "UCH6vXjt-BA7QHl0KnfL-7RQ"},
+    {"navn": "The Pet Collective", "kilde": "UCPIvT-zcQl2H0vabdXJGcpg"},
+    {"navn": "Morsomme familieklipp", "kilde": "UC_zEzzq54Rm0iy7lmmZbCIg"},
+    {"navn": "Kittisaurus", "kilde": "UCwcsDWGip6vtiZyCnvDoClQ"},
     {"navn": "The Dodo", "kilde": "UCINb0wqPz-A0dV9nARjJlOQ"},
     {"navn": "Dyreparken", "kilde": "UCUA3uw5ydJX8vSPdDMCHWuA"},
-    {"navn": "The Pet Collective", "kilde": "UCPIvT-zcQl2H0vabdXJGcpg"},
-    {"navn": "GeoBeats Animals", "kilde": "UC7_VH_kj0aD9vhuHmFheUYQ"},
     {"navn": "Nasjonalbiblioteket", "kilde": "UCbKQvjl1emq6Zj-Uij8BTbw"},
-    {"navn": "Cecilia Blomdahl", "kilde": "UCnFhQlaQIqs6vw_mmG0bRww"},
+    {"navn": "Arctic Norway", "kilde": "UC2fQVmge7N_oJCUFNdZLLSA"},
     {"navn": "Hurtigruten", "kilde": "UCEwm1z6NpsmVkkaGKHhyGJA"},
-    {"navn": "Visit Norway", "kilde": "UCzzrEMctOaVjLYKqDtHrfYA"}
+    {"navn": "Visit Norway", "kilde": "UCzzrEMctOaVjLYKqDtHrfYA"},
+    {"navn": "Cecilia Blomdahl", "kilde": "UCnFhQlaQIqs6vw_mmG0bRww"},
+    {"navn": "André Rieu", "kilde": "UCAaX9NjMCos_Qwz3n41eUgg"}
   ],
   "video": [
+    {"navn": "Morsomt", "ikon": "😄", "kilder": ["UCkAGrHCLFmlK3H2kd6isipg", "UCH6vXjt-BA7QHl0KnfL-7RQ", "UCPIvT-zcQl2H0vabdXJGcpg"]},
     {"navn": "Gammeldans", "ikon": "🪗", "kilder": ["PLgG0H7d45hNAIvCaagnjel5_3RUts4f-3", "PL9Ajs8ONm3KJw_uW0n8zHF-EaBTPBbm2K", "PLj4h8ZA8mCDVCY9ZbPqBOg-sDML1T1XSP", "PLU68B6-9LBmZLNt5Wsa7N3Sm1hsN0bMMk"]},
     {"navn": "Gamle slagere", "ikon": "🎶", "kilder": ["PLe4DPOsX7uhC0icQk1ITuOBKmnG_yN8-Q", "PLnNiIAtpMluH1vK8IbUl0QupKH4-PlB8k", "PLYmfCqLY3F7xa6-5Q562SFG6vJAmxqKfB"]},
     {"navn": "Danseband", "ikon": "💃", "kilder": ["PLJiSbNfuZ2MVUGXolZob_XAiJBXWu8an4", "PLOUlC9ZHjtgWz6Zz-dGzlNtnNVACnYH59"]},
