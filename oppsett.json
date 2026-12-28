@@ -46,14 +46,18 @@
     {"navn": "André Rieu", "kilde": "UCAaX9NjMCos_Qwz3n41eUgg"}
   ],
   "video": [
+    {"navn": "Honningsvågrevyen", "ikon": "🎭", "kilder": ["PLac6rAz7Y98TqQEcri9xX-UP6EiX4DCVT", "PL97B6391BCD7B1581", "PLB9D34A77A31A9172", "PLmGTlO2qpE6nKZxNamNOBd2XMI6DC3HdJ", "UCcl089-6auvVAWgb79L-a5w"]},
+    {"navn": "Rorbua og Oluf", "ikon": "🎣", "kilder": ["PLSnGqDnJhqd-gvW1e2fBp3D18oroZ9Mra", "PLRjewXdeKV8kZYV5U6o-B3b9gxV8ZYAEO", "PLjmt4GjYxfMleDVWUhivylUf-ueOVa7ST", "PLE8Aogpqv35wsnC2wbr6pvKLM25Ds--V2", "PLUEBxMWHij7F8XsZ0h3Wqw1AZMMQP50_n", "PL3AB2B6F9B125E334"]},
+    {"navn": "Norske komikere", "ikon": "😂", "kilder": ["PL919F813609580C00", "PL3tb98sMQ0kA2v2HZOdBGwF7tAGv4G6Zr", "PLrBpE6fo3aXO7HeSLQ-YzyBxoVd9thid-", "PLFA17D374A7079A63", "PL37EB6AFB9D042B66"]},
     {"navn": "Morsomt", "ikon": "😄", "kilder": ["UCkAGrHCLFmlK3H2kd6isipg", "UCH6vXjt-BA7QHl0KnfL-7RQ", "UCPIvT-zcQl2H0vabdXJGcpg"]},
     {"navn": "Gammeldans", "ikon": "🪗", "kilder": ["PLgG0H7d45hNAIvCaagnjel5_3RUts4f-3", "PL9Ajs8ONm3KJw_uW0n8zHF-EaBTPBbm2K", "PLj4h8ZA8mCDVCY9ZbPqBOg-sDML1T1XSP", "PLU68B6-9LBmZLNt5Wsa7N3Sm1hsN0bMMk"]},
     {"navn": "Gamle slagere", "ikon": "🎶", "kilder": ["PLe4DPOsX7uhC0icQk1ITuOBKmnG_yN8-Q", "PLnNiIAtpMluH1vK8IbUl0QupKH4-PlB8k", "PLYmfCqLY3F7xa6-5Q562SFG6vJAmxqKfB"]},
     {"navn": "Danseband", "ikon": "💃", "kilder": ["PLJiSbNfuZ2MVUGXolZob_XAiJBXWu8an4", "PLOUlC9ZHjtgWz6Zz-dGzlNtnNVACnYH59"]},
+    {"navn": "Nordnorske viser", "ikon": "🎸", "kilder": ["PLzSv-C7kt94YhRT_pqqd5gxr54jx--dIz", "PLh-s_qU5yXfbP_8ytUu7cKGjRKWiECZqN"]},
+    {"navn": "Dyr og natur", "ikon": "🐶", "kilder": ["UCINb0wqPz-A0dV9nARjJlOQ", "UCwmZiChSryoWQCZMIQezgTg"]},
     {"navn": "Nordnorsk natur", "ikon": "🏔️", "kilder": ["UCpSICJZsg2stHa-H7h48Owg"]},
     {"navn": "Norge før i tiden", "ikon": "🎞️", "kilder": ["UCbKQvjl1emq6Zj-Uij8BTbw"]},
     {"navn": "Togturer", "ikon": "🚂", "kilder": ["UCj-Xm8j6WBgKY8OG7s9r2vQ"]},
-    {"navn": "Dyr og natur", "ikon": "🐶", "kilder": ["UCINb0wqPz-A0dV9nARjJlOQ", "UCwmZiChSryoWQCZMIQezgTg"]},
     {"navn": "Mat", "ikon": "🍲", "kilder": ["UCdzR_2triPlkRtjgL7Embyw"]}
   ],
   "nyheter": [
