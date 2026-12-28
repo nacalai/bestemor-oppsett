@@ -1,0 +1,14 @@
+name: Gamle bilder
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 verktoy/bilder.py
+      - run: |
+          cd ut && git init -q -b bilder && git add . && git -c user.name=bilder -c user.email=bilder@users.noreply.github.com commit -qm "Bilder til gjennomsyn"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bilder
