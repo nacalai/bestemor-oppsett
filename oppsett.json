@@ -75,6 +75,7 @@
     { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "video", "tekst": "Se videoer", "ikon": "🎬", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.video", "vis": true },
     { "id": "spor", "tekst": "Slå opp", "ikon": "🔎", "farge": "#136A6F", "type": "app", "pakke": "no.willumsen.ny.spor", "vis": true },
+    { "id": "kalender", "tekst": "Kalender", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.kalender", "vis": true },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
     { "id": "horoskop", "tekst": "Horoskop", "ikon": "✨", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.horoskop", "vis": true },
     { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
