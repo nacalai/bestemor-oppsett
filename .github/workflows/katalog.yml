@@ -1,0 +1,19 @@
+name: NRK-katalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1,4"
+permissions:
+  contents: write
+jobs:
+  katalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 verktoy/katalog.py
+      - name: Legg den på egen gren uten historikk
+        run: |
+          mkdir ut && mv nrk.tsv ut/ && cd ut && git init -q -b katalog && git add nrk.tsv
+          git -c user.name=katalog -c user.email=katalog@users.noreply.github.com commit -qm "NRK-katalog"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" katalog
