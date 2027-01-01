@@ -3,8 +3,15 @@
   "knapp": { "vis": true, "tekst": "Underholdning", "hjemTekst": "Til bildene", "plassering": "oppe-klokka", "storrelse": "middels", "dempEtterSek": 0 },
   "meny": { "tittel": "Hva har du lyst til?", "kolonner": 3, "tilbakeEtterMin": 3 },
   "nyhet": { "id": "forsiden-1", "fra": "Nicolai", "klar": false },
-  "hjem": { "eget": true, "bilderEtterSek": 60, "fliser": ["tv", "radio", "nyheter", "vaer", "spill"] },
+  "hjem": { "eget": true, "bilderEtterSek": 60, "fliser": ["tv", "kryssord", "nyheter", "vaer", "radio"] },
   "oppdatering": "av",
+  "logoer": {
+    "NRK1": "https://tvguide.vg.no/backend/api/images/simplytv/1787817397134?w=384",
+    "NRK2": "https://tvguide.vg.no/backend/api/images/simplytv/1762434455197?w=384",
+    "NRK3": "https://tvguide.vg.no/backend/api/images/simplytv/1762434477939?w=384",
+    "TV 2": "https://tvguide.vg.no/backend/api/images/simplytv/1788436353051?w=384",
+    "TVNorge": "https://tvguide.vg.no/backend/api/images/simplytv/1775035575069?w=384"
+  },
   "tv": { "kanaler": ["nrk1_nordland", "nrk2", "nrk3"] },
   "vaer": { "sted": "Sortland", "lat": 68.6934, "lon": 15.413,
     "flere": [{ "sted": "Oslo", "hos": "hos Nicolai", "lat": 59.9139, "lon": 10.7522 }] },
@@ -75,6 +82,7 @@
   "fliser": [
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
     { "id": "radio", "tekst": "Høre radio", "ikon": "📻", "farge": "#9A5B00", "type": "app", "pakke": "no.nrk.mobil.radio", "vis": true },
+    { "id": "kryssord", "tekst": "Kryssord", "ikon": "✏️", "farge": "#99406B", "type": "app", "pakke": "no.willumsen.ny.kryssord", "vis": true },
     { "id": "nyheter", "tekst": "Nyheter", "ikon": "📰", "farge": "#44525E", "type": "nyheter", "vis": true },
     { "id": "vaer", "tekst": "Været", "ikon": "🌤️", "farge": "#136A6F", "type": "vaer", "vis": true },
     { "id": "video", "tekst": "Se videoer", "ikon": "🎬", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.video", "vis": true },
