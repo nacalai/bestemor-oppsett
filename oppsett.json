@@ -67,7 +67,10 @@
     {"navn": "NRK Nordland", "adresse": "https://www.nrk.no/nordland/toppsaker.rss", "gruppe": "lokalt", "logo": "https://static.nrk.no/publisering/kurator-visning/assets/apple-touch-icon.png"},
     {"navn": "NRK", "adresse": "https://www.nrk.no/toppsaker.rss", "gruppe": "norge", "logo": "https://static.nrk.no/publisering/kurator-visning/assets/apple-touch-icon.png"},
     {"navn": "VG", "adresse": "https://www.vg.no/rss/feed/?categories=1068", "gruppe": "norge", "logo": "https://www.vg.no/vgc/cdn/vgno/assets/apple-touch-icon.png"},
-    {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"}
+    {"navn": "TV 2", "adresse": "https://www.tv2.no/rss/nyheter", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"},
+    {"navn": "TV 2 Underholdning", "adresse": "https://www.tv2.no/rss/underholdning", "gruppe": "norge", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"},
+    {"navn": "TV 2 Sport", "adresse": "https://www.tv2.no/rss/sport", "gruppe": "sport", "logo": "https://www.tv2.no/view-resources/tv2no/public/common/lab_assets/img/favicon/apple-touch-icon.png"},
+    {"navn": "Museum Nord", "adresse": "https://www.museumnord.no/feed/", "gruppe": "lokalt", "logo": "https://www.museumnord.no/wp-content/uploads/2021/05/cropped-mn-bookmark-180x180.png"}
   ],
   "fliser": [
     { "id": "tv", "tekst": "Se på TV", "ikon": "📺", "farge": "#1F5E8C", "type": "tv", "vis": true },
@@ -77,6 +80,7 @@
     { "id": "video", "tekst": "Se videoer", "ikon": "🎬", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.video", "vis": true },
     { "id": "spor", "tekst": "Slå opp", "ikon": "🔎", "farge": "#136A6F", "type": "app", "pakke": "no.willumsen.ny.spor", "vis": true },
     { "id": "kalender", "tekst": "Kalender", "ikon": "🗓️", "farge": "#A63A2E", "type": "app", "pakke": "no.willumsen.ny.kalender", "vis": true },
+    { "id": "skjer", "tekst": "Skjer på Sortland", "ikon": "🎭", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.skjer", "vis": true },
     { "id": "spill", "tekst": "Spille", "ikon": "🧩", "farge": "#2F6B45", "type": "app", "pakke": "name.boyle.chris.sgtpuzzles", "vis": true },
     { "id": "horoskop", "tekst": "Horoskop", "ikon": "✨", "farge": "#5D4A8A", "type": "app", "pakke": "no.willumsen.ny.horoskop", "vis": true },
     { "id": "apent", "tekst": "Åpningstider", "ikon": "🕙", "farge": "#1F5E8C", "type": "app", "pakke": "no.willumsen.side.apent", "vis": true },
